@@ -1,4 +1,4 @@
-Totally vibe coded. Just throwing it up so other people can RGB on M16 R1 with linux. Requires sudo unless you set udev rules for stuff like:
+Totally vibe coded. Just throwing it up so other people can RGB on Alienware M16 R1 with linux. Requires sudo unless you set udev rules for stuff like:
 
 SUBSYSTEM=="hidraw", ATTRS{idVendor}=="187c", ATTRS{idProduct}=="0551", GROUP="users", MODE="0660"
 SUBSYSTEM=="hidraw", ATTRS{idVendor}=="0d62", ATTRS{idProduct}=="d2b0", GROUP="users", MODE="0660"
